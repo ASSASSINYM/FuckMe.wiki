@@ -1,0 +1,3 @@
+Welcome to the FuckMe wiki!
+
+rbenrttryti5u64m5y3h4tg3rfedwfbievuotnyktm;luiyehtgwrfe,i7u5j6y4hgt3fr3ew
